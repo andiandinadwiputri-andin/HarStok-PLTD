@@ -1,1 +1,1 @@
-https://script.google.com/macros/s/AKfycbzWdLYB4J2-6MukiHi6tef30dZ79n6gZWfw7ZQliuwFkkvzGttPKRTMqBxxC7fsza8t3g/exec
+window.CONFIG = { GAS_API_URL: 'https://script.google.com/macros/s/AKfycbzWdLYB4J2-6MukiHi6tef30dZ79n6gZWfw7ZQliuwFkkvzGttPKRTMqBxxC7fsza8t3g/exec', GOOGLE_LOGIN: false };
