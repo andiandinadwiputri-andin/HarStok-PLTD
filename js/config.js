@@ -1,1 +1,3 @@
-window.CONFIG = { GAS_API_URL: 'https://script.google.com/macros/s/AKfycbzWdLYB4J2-6MukiHi6tef30dZ79n6gZWfw7ZQliuwFkkvzGttPKRTMqBxxC7fsza8t3g/exec', GOOGLE_LOGIN: false };
+// Nilai yang perlu diisi: alamat Web App GAS (berakhiran /exec). Tidak ada rahasia di sini.
+// GOOGLE_LOGIN: ubah ke true bila Anda mengisi Google Client ID di menu Notifikasi & Kontak → Pengaturan.
+window.CONFIG = { GAS_API_URL: '', GOOGLE_LOGIN: false };

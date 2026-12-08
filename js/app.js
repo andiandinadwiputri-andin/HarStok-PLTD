@@ -3,7 +3,7 @@
   'use strict';
   const { $, $$, esc, ic, fmt, L, Sess, API, Data, UI, Router, Pages, App, keyOf } = W.HS;
   const SHORT = { mutasi: 'Masuk/Keluar', notifikasi: 'Notifikasi & CRM', 'order-baru': 'Order Baru', 'surat-jalan': 'Surat Jalan' };
-  const PRIO = { TEKNISI: ['dashboard', 'stok', 'order-baru', 'order'], ADMIN: ['dashboard', 'stok', 'order', 'surat-jalan'], MANAGER: ['dashboard', 'approval', 'order', 'laporan'] };
+  const PRIO = { TEKNISI: ['dashboard', 'stok', 'order-baru', 'order'], ADMIN: ['dashboard', 'stok', 'order', 'surat-jalan'], MANAGER: ['dashboard', 'approval', 'order', 'laporan'], TAMU: ['dashboard', 'stok', 'laporan', 'order'] };
   const TAG = 'DATA AKURAT · STOK TERJAGA · MESIN ANDAL';
   let installEv = null;
 
