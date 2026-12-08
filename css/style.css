@@ -290,3 +290,5 @@ table.t { width: 100%; border-collapse: collapse; font-size: 13px; }
 }
 .brand > div { min-width: 0; } .brand h1 { overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 640px) { .brand h1 { font-size: 15px; } .plnlogo { height: 26px; padding: 2px 5px; } .userchip { gap: 6px; } .hdr-r { gap: 6px; } .hdr-in { gap: 6px; } }
+.login .atau{display:flex;align-items:center;gap:10px;color:var(--mut,#5b6b82);font-size:11.5px;letter-spacing:.12em;margin:2px 0}
+.login .atau::before,.login .atau::after{content:"";flex:1;height:1px;background:var(--bd,#cfe0f1)}
